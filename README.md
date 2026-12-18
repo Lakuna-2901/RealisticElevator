@@ -31,3 +31,8 @@ I highly recommend giving everyone the `realisticelevator.goto` permission, beca
 ## Compiling
 
 RealisticElevator is written for Java 8 and uses Maven as its build system. To build the plugin JAR, run the Maven package lifecycle.
+
+## Paper 1.21.1 port (Lakuna-2901 fork, 2.0.0-lakuna.1)
+
+Ported to Paper 1.21.1 / Java 21 (api-version '1.21'). No Java code changes
+were needed. License (GPL-3.0, COPYING) unchanged, bundled in the jar.
